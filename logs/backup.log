@@ -399,3 +399,123 @@ Thu 27 Aug 03:03:07 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
 Fri 28 Aug 03:03:11 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-08-28.db (18G)
 Fri 28 Aug 03:03:11 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
 [2026-08-28T03:03:11Z] Finished database-backup (exit: 0)
+[2026-08-29T03:00:01Z] Starting database-backup
+Sat 29 Aug 03:03:12 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-08-29.db (18G)
+Sat 29 Aug 03:03:13 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-08-29T03:03:13Z] Finished database-backup (exit: 0)
+[2026-08-30T03:00:01Z] Starting database-backup
+Sun 30 Aug 03:18:24 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-08-30.db (18G)
+Sun 30 Aug 03:18:24 UTC 2026: Retention — 6 backup(s) kept (last 3 days)
+[2026-08-30T03:18:24Z] Finished database-backup (exit: 0)
+[2026-08-31T03:00:01Z] Starting database-backup
+Mon 31 Aug 03:07:17 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-08-31.db (18G)
+Mon 31 Aug 03:07:18 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-08-31T03:07:18Z] Finished database-backup (exit: 0)
+[2026-09-01T03:00:01Z] Starting database-backup
+Tue  1 Sep 04:02:14 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-01.db (18G)
+Tue  1 Sep 04:02:15 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-01T04:02:15Z] Finished database-backup (exit: 0)
+[2026-09-02T03:00:01Z] Starting database-backup
+Wed  2 Sep 03:03:13 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-02.db (18G)
+Wed  2 Sep 03:03:13 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-02T03:03:13Z] Finished database-backup (exit: 0)
+[2026-09-03T03:00:01Z] Starting database-backup
+Thu  3 Sep 04:51:04 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-03.db (19G)
+Thu  3 Sep 04:51:04 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-03T04:51:04Z] Finished database-backup (exit: 0)
+[2026-09-04T03:00:01Z] Starting database-backup
+Fri  4 Sep 06:05:12 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-04.db (20G)
+Fri  4 Sep 06:05:12 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-04T06:05:12Z] Finished database-backup (exit: 0)
+[2026-09-05T03:00:01Z] Starting database-backup
+Sat  5 Sep 06:05:16 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-05.db (20G)
+Sat  5 Sep 06:05:16 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-05T06:05:16Z] Finished database-backup (exit: 0)
+[2026-09-07T03:00:01Z] Starting database-backup
+Mon  7 Sep 06:05:17 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-07.db (20G)
+Mon  7 Sep 06:05:17 UTC 2026: Retention — 3 backup(s) kept (last 3 days)
+[2026-09-07T06:05:17Z] Finished database-backup (exit: 0)
+[2026-09-08T03:00:01Z] Starting database-backup
+Tue  8 Sep 03:06:14 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-08.db (20G)
+Tue  8 Sep 03:06:14 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-08T03:06:14Z] Finished database-backup (exit: 0)
+[2026-09-09T03:00:01Z] Starting database-backup
+Wed  9 Sep 03:23:58 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-09.db (20G)
+Wed  9 Sep 03:23:58 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-09T03:23:58Z] Finished database-backup (exit: 0)
+[2026-09-10T03:00:01Z] Starting database-backup
+Thu 10 Sep 03:03:36 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-10.db (20G)
+Thu 10 Sep 03:03:36 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-10T03:03:36Z] Finished database-backup (exit: 0)
+[2026-09-11T03:00:01Z] Starting database-backup
+Fri 11 Sep 03:03:34 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-11.db (20G)
+Fri 11 Sep 03:03:34 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-11T03:03:34Z] Finished database-backup (exit: 0)
+[2026-09-12T03:00:01Z] Starting database-backup
+Sat 12 Sep 03:03:36 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-12.db (20G)
+Sat 12 Sep 03:03:38 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-12T03:03:38Z] Finished database-backup (exit: 0)
+[2026-09-13T03:00:01Z] Starting database-backup
+Sun 13 Sep 06:05:39 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-13.db (20G)
+Sun 13 Sep 06:05:39 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-13T06:05:39Z] Finished database-backup (exit: 0)
+[2026-09-14T03:00:01Z] Starting database-backup
+Mon 14 Sep 06:04:11 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-14.db (21G)
+Mon 14 Sep 06:04:11 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-14T06:04:11Z] Finished database-backup (exit: 0)
+[2026-09-15T03:00:01Z] Starting database-backup
+Tue 15 Sep 03:27:11 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-15.db (21G)
+Tue 15 Sep 03:27:11 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-15T03:27:11Z] Finished database-backup (exit: 0)
+[2026-09-16T03:00:01Z] Starting database-backup
+Wed 16 Sep 03:18:07 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-16.db (21G)
+Wed 16 Sep 03:18:07 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-16T03:18:07Z] Finished database-backup (exit: 0)
+[2026-09-17T03:00:01Z] Starting database-backup
+Thu 17 Sep 04:45:51 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-17.db (21G)
+Thu 17 Sep 04:45:51 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-17T04:45:51Z] Finished database-backup (exit: 0)
+[2026-09-18T03:00:01Z] Starting database-backup
+Fri 18 Sep 03:29:55 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-18.db (22G)
+Fri 18 Sep 03:29:56 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-18T03:29:56Z] Finished database-backup (exit: 0)
+[2026-09-19T03:00:01Z] Starting database-backup
+Sat 19 Sep 03:08:05 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-19.db (22G)
+Sat 19 Sep 03:08:06 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-19T03:08:06Z] Finished database-backup (exit: 0)
+[2026-09-20T03:00:01Z] Starting database-backup
+Sun 20 Sep 06:21:31 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-20.db (22G)
+Sun 20 Sep 06:21:32 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-20T06:21:32Z] Finished database-backup (exit: 0)
+[2026-09-21T03:00:01Z] Starting database-backup
+Mon 21 Sep 03:07:06 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-21.db (22G)
+Mon 21 Sep 03:07:06 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-21T03:07:06Z] Finished database-backup (exit: 0)
+[2026-09-22T03:00:02Z] Starting database-backup
+Tue 22 Sep 06:06:04 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-22.db (22G)
+Tue 22 Sep 06:06:05 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-22T06:06:05Z] Finished database-backup (exit: 0)
+[2026-09-23T03:00:01Z] Starting database-backup
+Wed 23 Sep 04:01:31 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-23.db (22G)
+Wed 23 Sep 04:01:32 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-23T04:01:32Z] Finished database-backup (exit: 0)
+[2026-09-24T03:00:02Z] Starting database-backup
+Thu 24 Sep 03:04:08 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-24.db (22G)
+Thu 24 Sep 03:04:08 UTC 2026: Retention — 5 backup(s) kept (last 3 days)
+[2026-09-24T03:04:08Z] Finished database-backup (exit: 0)
+[2026-09-25T03:00:01Z] Starting database-backup
+Fri 25 Sep 03:07:00 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-25.db (22G)
+Fri 25 Sep 03:07:02 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-25T03:07:02Z] Finished database-backup (exit: 0)
+[2026-09-27T03:00:01Z] Starting database-backup
+Sun 27 Sep 03:06:18 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-27.db (23G)
+Sun 27 Sep 03:06:18 UTC 2026: Retention — 4 backup(s) kept (last 3 days)
+[2026-09-27T03:06:18Z] Finished database-backup (exit: 0)
+[2026-09-28T03:00:01Z] Starting database-backup
+Mon 28 Sep 03:29:04 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-09-28.db (23G)
+Mon 28 Sep 03:29:04 UTC 2026: Retention — 3 backup(s) kept (last 3 days)
+[2026-09-28T03:29:04Z] Finished database-backup (exit: 0)
+[2026-12-06T19:40:03Z] Starting database-backup
+Sun  6 Dec 19:44:16 UTC 2026: OK — backup created: /home/parison/projects/first-repo/data/backups/polymarket_tracker_2026-12-06.db (23G)
+Sun  6 Dec 19:44:16 UTC 2026: Retention — 1 backup(s) kept (last 3 days)
+[2026-12-06T19:44:16Z] Finished database-backup (exit: 0)

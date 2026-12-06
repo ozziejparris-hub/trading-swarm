@@ -2160,3 +2160,1304 @@ total size is 9,527,371  speedup is 14.19
 [2026-08-28T02:06:15Z] Pruning old backups (keeping 14 days)...
 [2026-08-28T02:06:15Z] Backup complete. Drive usage: 61G used
 [2026-08-28T02:06:15Z] Backup complete. Drive usage: 61G used
+[2026-08-29T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-29
+[2026-08-29T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-29
+[2026-08-29T02:00:01Z] Checkpointing WAL...
+[2026-08-29T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-08-29T02:00:01Z] Backing up database...
+[2026-08-29T02:00:01Z] Backing up database...
+[2026-08-29T02:06:13Z] DB backup complete: 4.7G
+[2026-08-29T02:06:13Z] DB backup complete: 4.7G
+[2026-08-29T02:06:13Z] Backing up brain/...
+[2026-08-29T02:06:13Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/code-hygiene/
+agent-outputs/code-hygiene/2026-08-28-weekly.md
+agent-outputs/code-hygiene/telegram-alert.md
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-08-28-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-08-28-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-08-28-str002-scoring.json
+
+sent 647,878 bytes  received 314 bytes  1,296,384.00 bytes/sec
+total size is 9,622,006  speedup is 14.84
+[2026-08-29T02:06:14Z] Brain backup complete
+[2026-08-29T02:06:14Z] Brain backup complete
+[2026-08-29T02:06:14Z] Pruning old backups (keeping 14 days)...
+[2026-08-29T02:06:14Z] Pruning old backups (keeping 14 days)...
+[2026-08-29T02:06:14Z] Backup complete. Drive usage: 61G used
+[2026-08-29T02:06:14Z] Backup complete. Drive usage: 61G used
+[2026-08-30T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-30
+[2026-08-30T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-30
+[2026-08-30T02:00:01Z] Checkpointing WAL...
+[2026-08-30T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-08-30T02:00:01Z] Backing up database...
+[2026-08-30T02:00:01Z] Backing up database...
+[2026-08-30T02:06:22Z] DB backup complete: 4.7G
+[2026-08-30T02:06:22Z] DB backup complete: 4.7G
+[2026-08-30T02:06:22Z] Backing up brain/...
+[2026-08-30T02:06:22Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+lessons-learned.md
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-08-29-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-08-29-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-08-29-str002-scoring.json
+agent-outputs/training-librarian/
+agent-outputs/training-librarian/2026-08-29-weekly.md
+agent-outputs/training-librarian/contract-checks.log
+
+sent 729,487 bytes  received 341 bytes  1,459,656.00 bytes/sec
+total size is 9,736,853  speedup is 13.34
+[2026-08-30T02:06:22Z] Brain backup complete
+[2026-08-30T02:06:22Z] Brain backup complete
+[2026-08-30T02:06:22Z] Pruning old backups (keeping 14 days)...
+[2026-08-30T02:06:22Z] Pruning old backups (keeping 14 days)...
+[2026-08-30T02:06:23Z] Backup complete. Drive usage: 62G used
+[2026-08-30T02:06:23Z] Backup complete. Drive usage: 62G used
+[2026-08-31T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-31
+[2026-08-31T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-08-31
+[2026-08-31T02:00:04Z] Checkpointing WAL...
+[2026-08-31T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-08-31T02:00:04Z] Backing up database...
+[2026-08-31T02:00:04Z] Backing up database...
+[2026-08-31T02:06:14Z] DB backup complete: 4.7G
+[2026-08-31T02:06:14Z] DB backup complete: 4.7G
+[2026-08-31T02:06:14Z] Backing up brain/...
+[2026-08-31T02:06:14Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-08-30-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-08-30-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-08-30-str002-scoring.json
+decisions/
+decisions/2026-08-30-canonical-writer-column-gap.md
+decisions/2026-08-30-end-to-end-verification.md
+decisions/2026-08-30-geo-backlog-and-category-reach.md
+
+sent 717,849 bytes  received 341 bytes  1,436,380.00 bytes/sec
+total size is 9,889,697  speedup is 13.77
+[2026-08-31T02:06:14Z] Brain backup complete
+[2026-08-31T02:06:14Z] Brain backup complete
+[2026-08-31T02:06:14Z] Pruning old backups (keeping 14 days)...
+[2026-08-31T02:06:14Z] Pruning old backups (keeping 14 days)...
+[2026-08-31T02:06:14Z] Backup complete. Drive usage: 62G used
+[2026-08-31T02:06:14Z] Backup complete. Drive usage: 62G used
+[2026-09-01T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-01
+[2026-09-01T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-01
+[2026-09-01T02:00:01Z] Checkpointing WAL...
+[2026-09-01T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-01T02:00:01Z] Backing up database...
+[2026-09-01T02:00:01Z] Backing up database...
+[2026-09-01T02:06:31Z] DB backup complete: 4.7G
+[2026-09-01T02:06:31Z] DB backup complete: 4.7G
+[2026-09-01T02:06:31Z] Backing up brain/...
+[2026-09-01T02:06:31Z] Backing up brain/...
+sending incremental file list
+./
+feedback_loop_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+kpis.md
+polymarket_changelog_state.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-08-31-audit.json
+agent-outputs/feedback-loop/
+agent-outputs/feedback-loop/2026-08-31-weekly-audit.md
+agent-outputs/performance-analyst/
+agent-outputs/performance-analyst/2026-08-31-weekly.md
+agent-outputs/positions-scan/
+agent-outputs/positions-scan/2026-08-31-positions-scan.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-08-31-pre-res-scan.json
+agent-outputs/signal-agent/
+agent-outputs/signal-agent/2026-08-31-08-signal-report.md
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-08-31-str002-scoring.json
+agent-outputs/trader-intelligence/
+agent-outputs/trader-intelligence/2026-08-31-intelligence-report.json
+decisions/
+decisions/2026-08-30-category-classifier-investigation.md
+decisions/2026-08-31-classifier-schema-migration.md
+decisions/2026-08-31-geo-scoping-inventory.md
+decisions/2026-08-31-ingest-category-defect.md
+decisions/2026-08-31-local-llm-consolidation-assessment.md
+decisions/2026-08-31-prefilter-implementation.md
+decisions/2026-08-31-relevance-classifier-design.md
+decisions/2026-08-31-slug-fetch.md
+decisions/2026-08-31-tier3-credit-shutdown.md
+decisions/2026-08-31-why-unknown-investigation.md
+trader-profiles/
+trader-profiles/0x1104d937f3635fc20f42d56c2855e72f0ec5002a.json
+trader-profiles/0x63c6169ce52343b2de939559cfc7cc42d66a3e53.json
+trader-profiles/0x6b025355d035a679205ae23de33c7e9abe71e5fc.json
+trader-profiles/0xc624cccd414dc90ea329f06cf535fafa40d2ee24.json
+trader-profiles/0xd218e474776403a330142299f7796e8ba32eb5c9.json
+trader-profiles/0xe5b1127e95ba936fa4cb81ce6b5b998fd950ca96.json
+
+sent 1,035,051 bytes  received 774 bytes  2,071,650.00 bytes/sec
+total size is 10,272,514  speedup is 9.92
+[2026-09-01T02:06:31Z] Brain backup complete
+[2026-09-01T02:06:31Z] Brain backup complete
+[2026-09-01T02:06:31Z] Pruning old backups (keeping 14 days)...
+[2026-09-01T02:06:31Z] Pruning old backups (keeping 14 days)...
+[2026-09-01T02:06:31Z] Backup complete. Drive usage: 63G used
+[2026-09-01T02:06:31Z] Backup complete. Drive usage: 63G used
+[2026-09-02T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-02
+[2026-09-02T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-02
+[2026-09-02T02:00:01Z] Checkpointing WAL...
+[2026-09-02T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-02T02:00:01Z] Backing up database...
+[2026-09-02T02:00:01Z] Backing up database...
+[2026-09-02T02:06:22Z] DB backup complete: 4.7G
+[2026-09-02T02:06:22Z] DB backup complete: 4.7G
+[2026-09-02T02:06:22Z] Backing up brain/...
+[2026-09-02T02:06:22Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-01-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-01-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-01-str002-scoring.json
+decisions/
+decisions/2026-09-01-gate-sets.md
+decisions/2026-09-01-session-summary-0831-0901.md
+decisions/2026-09-01-slug-fetch-unswept.md
+decisions/gate-sets-2026-09-01/
+decisions/gate-sets-2026-09-01/labels.csv
+decisions/gate-sets-2026-09-01/manifest.json
+decisions/gate-sets-2026-09-01/set_a.csv
+decisions/gate-sets-2026-09-01/set_b.csv
+decisions/gate-sets-2026-09-01/set_c.csv
+decisions/gate-sets-2026-09-01/spotcheck_blind.csv
+decisions/gate-sets-2026-09-01/spotcheck_meta.json
+
+sent 1,039,377 bytes  received 470 bytes  2,079,694.00 bytes/sec
+total size is 10,724,899  speedup is 10.31
+[2026-09-02T02:06:22Z] Brain backup complete
+[2026-09-02T02:06:22Z] Brain backup complete
+[2026-09-02T02:06:22Z] Pruning old backups (keeping 14 days)...
+[2026-09-02T02:06:22Z] Pruning old backups (keeping 14 days)...
+[2026-09-02T02:06:23Z] Backup complete. Drive usage: 63G used
+[2026-09-02T02:06:23Z] Backup complete. Drive usage: 63G used
+[2026-09-03T02:00:07Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-03
+[2026-09-03T02:00:07Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-03
+[2026-09-03T02:00:07Z] Checkpointing WAL...
+[2026-09-03T02:00:07Z] Checkpointing WAL...
+0|0|0
+[2026-09-03T02:00:07Z] Backing up database...
+[2026-09-03T02:00:07Z] Backing up database...
+[2026-09-03T02:06:59Z] DB backup complete: 4.9G
+[2026-09-03T02:06:59Z] DB backup complete: 4.9G
+[2026-09-03T02:06:59Z] Backing up brain/...
+[2026-09-03T02:06:59Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-02-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-02-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-02-str002-scoring.json
+
+sent 669,251 bytes  received 274 bytes  446,350.00 bytes/sec
+total size is 10,803,103  speedup is 16.14
+[2026-09-03T02:07:00Z] Brain backup complete
+[2026-09-03T02:07:00Z] Brain backup complete
+[2026-09-03T02:07:00Z] Pruning old backups (keeping 14 days)...
+[2026-09-03T02:07:00Z] Pruning old backups (keeping 14 days)...
+[2026-09-03T02:07:00Z] Backup complete. Drive usage: 64G used
+[2026-09-03T02:07:00Z] Backup complete. Drive usage: 64G used
+[2026-09-04T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-04
+[2026-09-04T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-04
+[2026-09-04T02:00:01Z] Checkpointing WAL...
+[2026-09-04T02:00:01Z] Checkpointing WAL...
+[2026-09-04T02:00:02Z] Backing up database...
+[2026-09-04T02:00:02Z] Backing up database...
+[2026-09-04T02:07:30Z] DB backup complete: 5.1G
+[2026-09-04T02:07:30Z] DB backup complete: 5.1G
+[2026-09-04T02:07:30Z] Backing up brain/...
+[2026-09-04T02:07:30Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-03-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-03-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-03-str002-scoring.json
+decisions/
+decisions/2026-09-03-classifier-llm-stage.md
+decisions/2026-09-03-gate-result.md
+
+sent 705,715 bytes  received 319 bytes  1,412,068.00 bytes/sec
+total size is 10,915,575  speedup is 15.46
+[2026-09-04T02:07:30Z] Brain backup complete
+[2026-09-04T02:07:30Z] Brain backup complete
+[2026-09-04T02:07:30Z] Pruning old backups (keeping 14 days)...
+[2026-09-04T02:07:30Z] Pruning old backups (keeping 14 days)...
+[2026-09-04T02:07:31Z] Backup complete. Drive usage: 65G used
+[2026-09-04T02:07:31Z] Backup complete. Drive usage: 65G used
+[2026-09-05T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-05
+[2026-09-05T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-05
+[2026-09-05T02:00:01Z] Checkpointing WAL...
+[2026-09-05T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-05T02:00:01Z] Backing up database...
+[2026-09-05T02:00:01Z] Backing up database...
+[2026-09-05T02:07:38Z] DB backup complete: 5.1G
+[2026-09-05T02:07:38Z] DB backup complete: 5.1G
+[2026-09-05T02:07:38Z] Backing up brain/...
+[2026-09-05T02:07:38Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-04-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-04-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-04-str002-scoring.json
+decisions/
+decisions/2026-09-03-gate-result.md
+decisions/2026-09-04-gate-recall-diagnosis.md
+decisions/2026-09-04-limit-restore-and-sweep-closure.md
+decisions/2026-09-04-thesis-population-lineage.md
+decisions/2026-09-04-track2-ci-power-prereg.md
+
+sent 786,410 bytes  received 380 bytes  1,573,580.00 bytes/sec
+total size is 11,090,523  speedup is 14.10
+[2026-09-05T02:07:38Z] Brain backup complete
+[2026-09-05T02:07:38Z] Brain backup complete
+[2026-09-05T02:07:38Z] Pruning old backups (keeping 14 days)...
+[2026-09-05T02:07:38Z] Pruning old backups (keeping 14 days)...
+[2026-09-05T02:07:38Z] Backup complete. Drive usage: 65G used
+[2026-09-05T02:07:38Z] Backup complete. Drive usage: 65G used
+[2026-09-06T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-06
+[2026-09-06T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-06
+[2026-09-06T02:00:01Z] Checkpointing WAL...
+[2026-09-06T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-06T02:00:01Z] Backing up database...
+[2026-09-06T02:00:01Z] Backing up database...
+[2026-09-06T02:07:37Z] DB backup complete: 5.1G
+[2026-09-06T02:07:37Z] DB backup complete: 5.1G
+[2026-09-06T02:07:37Z] Backing up brain/...
+[2026-09-06T02:07:37Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-05-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-05-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-05-str002-scoring.json
+decisions/
+decisions/2026-09-05-canonical-skill-metric-design.md
+decisions/2026-09-05-copy-trade-decay-prereg.md
+decisions/2026-09-05-directional-skill-prereg.md
+decisions/2026-09-05-directional-skill-result.md
+decisions/2026-09-05-execution-signal-feasibility.md
+decisions/2026-09-05-n0-gap-check.md
+decisions/2026-09-05-timing-execution-inventory.md
+decisions/2026-09-05-track2-result.md
+decisions/MASTER_HANDOVER_2026-09-05.md
+
+sent 853,259 bytes  received 456 bytes  1,707,430.00 bytes/sec
+total size is 11,345,589  speedup is 13.29
+[2026-09-06T02:07:37Z] Brain backup complete
+[2026-09-06T02:07:37Z] Brain backup complete
+[2026-09-06T02:07:37Z] Pruning old backups (keeping 14 days)...
+[2026-09-06T02:07:37Z] Pruning old backups (keeping 14 days)...
+[2026-09-06T02:07:38Z] Backup complete. Drive usage: 66G used
+[2026-09-06T02:07:38Z] Backup complete. Drive usage: 66G used
+[2026-09-07T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-07
+[2026-09-07T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-07
+[2026-09-07T02:00:04Z] Checkpointing WAL...
+[2026-09-07T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-07T02:00:04Z] Backing up database...
+[2026-09-07T02:00:04Z] Backing up database...
+[2026-09-07T02:07:30Z] DB backup complete: 5.1G
+[2026-09-07T02:07:30Z] DB backup complete: 5.1G
+[2026-09-07T02:07:30Z] Backing up brain/...
+[2026-09-07T02:07:30Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-06-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-06-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-06-str002-scoring.json
+decisions/
+decisions/2026-09-06-cross-arc-selection-reversal-pattern.md
+decisions/2026-09-06-directional-skill-discrepancy-pit-pool-power.md
+decisions/2026-09-06-directional-skill-exploratory-custody.md
+decisions/2026-09-06-directional-skill-null-calibration.md
+decisions/2026-09-06-directional-skill-persistence-prereg.md
+decisions/2026-09-06-directional-skill-persistence-test-run-2.md
+decisions/2026-09-06-directional-skill-persistence-test-run.md
+decisions/2026-09-06-external-dataset-scoping-and-prereg-amendment.md
+decisions/2026-09-06-match-control-determinism-fix.md
+decisions/2026-09-06-reps-bh-effect-isolation.md
+decisions/2026-09-06-session-summary.md
+decisions/MASTER_HANDOVER_2026-09-05.md
+decisions/MASTER_HANDOVER_2026-09-06.md
+
+sent 899,075 bytes  received 532 bytes  1,799,214.00 bytes/sec
+total size is 11,615,731  speedup is 12.91
+[2026-09-07T02:07:30Z] Brain backup complete
+[2026-09-07T02:07:30Z] Brain backup complete
+[2026-09-07T02:07:30Z] Pruning old backups (keeping 14 days)...
+[2026-09-07T02:07:30Z] Pruning old backups (keeping 14 days)...
+[2026-09-07T02:07:30Z] Backup complete. Drive usage: 67G used
+[2026-09-07T02:07:30Z] Backup complete. Drive usage: 67G used
+[2026-09-08T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-08
+[2026-09-08T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-08
+[2026-09-08T02:00:01Z] Checkpointing WAL...
+[2026-09-08T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-08T02:00:01Z] Backing up database...
+[2026-09-08T02:00:01Z] Backing up database...
+[2026-09-08T02:07:47Z] DB backup complete: 5.1G
+[2026-09-08T02:07:47Z] DB backup complete: 5.1G
+[2026-09-08T02:07:47Z] Backing up brain/...
+[2026-09-08T02:07:47Z] Backing up brain/...
+sending incremental file list
+./
+feedback_loop_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+polymarket_changelog_state.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-07-audit.json
+agent-outputs/feedback-loop/
+agent-outputs/feedback-loop/2026-09-07-weekly-audit.md
+agent-outputs/positions-scan/
+agent-outputs/positions-scan/2026-09-07-positions-scan.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-07-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-07-str002-scoring.json
+decisions/
+decisions/2026-09-07-backtest-window-population-test-chronic-failure-diagnosis.md
+decisions/2026-09-07-canonical-enforcement-part1-stop.md
+decisions/2026-09-07-canonical-violations-part2-fix.md
+decisions/2026-09-07-failure-age-tracking.md
+decisions/2026-09-07-session-summary.md
+decisions/2026-09-07-stranded-markets-figure-reconciliation.md
+decisions/2026-09-07-telegram-alert-audit.md
+decisions/2026-09-07-telegram-remediation.md
+
+sent 851,443 bytes  received 515 bytes  1,703,916.00 bytes/sec
+total size is 11,863,183  speedup is 13.92
+[2026-09-08T02:07:47Z] Brain backup complete
+[2026-09-08T02:07:47Z] Brain backup complete
+[2026-09-08T02:07:47Z] Pruning old backups (keeping 14 days)...
+[2026-09-08T02:07:47Z] Pruning old backups (keeping 14 days)...
+[2026-09-08T02:07:48Z] Backup complete. Drive usage: 68G used
+[2026-09-08T02:07:48Z] Backup complete. Drive usage: 68G used
+[2026-09-09T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-09
+[2026-09-09T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-09
+[2026-09-09T02:00:04Z] Checkpointing WAL...
+[2026-09-09T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-09T02:00:04Z] Backing up database...
+[2026-09-09T02:00:04Z] Backing up database...
+[2026-09-09T02:07:44Z] DB backup complete: 5.1G
+[2026-09-09T02:07:44Z] DB backup complete: 5.1G
+[2026-09-09T02:07:44Z] Backing up brain/...
+[2026-09-09T02:07:44Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-08-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-08-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-08-str002-scoring.json
+
+sent 695,471 bytes  received 274 bytes  463,830.00 bytes/sec
+total size is 11,949,197  speedup is 17.17
+[2026-09-09T02:07:45Z] Brain backup complete
+[2026-09-09T02:07:45Z] Brain backup complete
+[2026-09-09T02:07:45Z] Pruning old backups (keeping 14 days)...
+[2026-09-09T02:07:45Z] Pruning old backups (keeping 14 days)...
+[2026-09-09T02:07:45Z] Backup complete. Drive usage: 68G used
+[2026-09-09T02:07:45Z] Backup complete. Drive usage: 68G used
+[2026-09-10T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-10
+[2026-09-10T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-10
+[2026-09-10T02:00:04Z] Checkpointing WAL...
+[2026-09-10T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-10T02:00:04Z] Backing up database...
+[2026-09-10T02:00:04Z] Backing up database...
+[2026-09-10T02:07:52Z] DB backup complete: 5.1G
+[2026-09-10T02:07:52Z] DB backup complete: 5.1G
+[2026-09-10T02:07:52Z] Backing up brain/...
+[2026-09-10T02:07:52Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-09-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-09-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-09-str002-scoring.json
+decisions/
+decisions/2026-09-09-background-backfill-ingest-evaluation.md
+decisions/2026-09-09-compare-trade-evaluators-retire.md
+decisions/2026-09-09-final-telegram-cut.md
+decisions/2026-09-09-geo-backfill-wiring-decision.md
+decisions/2026-09-09-geo-drain-blast-radius.md
+decisions/2026-09-09-geo-drain-execution.md
+decisions/2026-09-09-predrain-baseline-capture.md
+decisions/2026-09-09-session-summary.md
+decisions/2026-09-09-telegram-senders-audit-db-audit-and-legendary.md
+
+sent 875,057 bytes  received 452 bytes  1,751,018.00 bytes/sec
+total size is 12,209,389  speedup is 13.95
+[2026-09-10T02:07:52Z] Brain backup complete
+[2026-09-10T02:07:52Z] Brain backup complete
+[2026-09-10T02:07:52Z] Pruning old backups (keeping 14 days)...
+[2026-09-10T02:07:52Z] Pruning old backups (keeping 14 days)...
+[2026-09-10T02:07:53Z] Backup complete. Drive usage: 69G used
+[2026-09-10T02:07:53Z] Backup complete. Drive usage: 69G used
+[2026-09-11T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-11
+[2026-09-11T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-11
+[2026-09-11T02:00:01Z] Checkpointing WAL...
+[2026-09-11T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-11T02:00:01Z] Backing up database...
+[2026-09-11T02:00:01Z] Backing up database...
+[2026-09-11T02:07:42Z] DB backup complete: 5.2G
+[2026-09-11T02:07:42Z] DB backup complete: 5.2G
+[2026-09-11T02:07:42Z] Backing up brain/...
+[2026-09-11T02:07:42Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-10-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-10-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-10-str002-scoring.json
+decisions/
+decisions/2026-09-05-copy-trade-decay-prereg.md
+decisions/2026-09-10-copy-trade-decay-outcome-rule-rerun.md
+decisions/2026-09-10-copy-trade-decay-price-substitution-verification.md
+decisions/2026-09-10-copy-trade-decay-result.md
+decisions/2026-09-10-geo-backfill-wiring-implementation.md
+decisions/2026-09-10-own-market-calibration.md
+decisions/2026-09-10-session-summary.md
+
+sent 877,121 bytes  received 410 bytes  585,020.67 bytes/sec
+total size is 12,449,333  speedup is 14.19
+[2026-09-11T02:07:43Z] Brain backup complete
+[2026-09-11T02:07:43Z] Brain backup complete
+[2026-09-11T02:07:43Z] Pruning old backups (keeping 14 days)...
+[2026-09-11T02:07:43Z] Pruning old backups (keeping 14 days)...
+[2026-09-11T02:07:43Z] Backup complete. Drive usage: 69G used
+[2026-09-11T02:07:43Z] Backup complete. Drive usage: 69G used
+[2026-09-12T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-12
+[2026-09-12T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-12
+[2026-09-12T02:00:01Z] Checkpointing WAL...
+[2026-09-12T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-12T02:00:01Z] Backing up database...
+[2026-09-12T02:00:01Z] Backing up database...
+[2026-09-12T02:07:43Z] DB backup complete: 5.2G
+[2026-09-12T02:07:43Z] DB backup complete: 5.2G
+[2026-09-12T02:07:43Z] Backing up brain/...
+[2026-09-12T02:07:43Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-11-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-11-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-11-str002-scoring.json
+decisions/
+decisions/2026-09-11-elo-tier-causal-test-and-elo-snapshots-inventory.md
+decisions/2026-09-11-session-summary.md
+decisions/2026-09-11-skilled-presence-causal-vs-compositional.md
+decisions/2026-09-11-telegram-token-log-leak.md
+
+sent 794,857 bytes  received 353 bytes  530,140.00 bytes/sec
+total size is 12,624,979  speedup is 15.88
+[2026-09-12T02:07:44Z] Brain backup complete
+[2026-09-12T02:07:44Z] Brain backup complete
+[2026-09-12T02:07:44Z] Pruning old backups (keeping 14 days)...
+[2026-09-12T02:07:44Z] Pruning old backups (keeping 14 days)...
+[2026-09-12T02:07:45Z] Backup complete. Drive usage: 70G used
+[2026-09-12T02:07:45Z] Backup complete. Drive usage: 70G used
+[2026-09-13T02:00:07Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-13
+[2026-09-13T02:00:07Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-13
+[2026-09-13T02:00:07Z] Checkpointing WAL...
+[2026-09-13T02:00:07Z] Checkpointing WAL...
+0|0|0
+[2026-09-13T02:00:07Z] Backing up database...
+[2026-09-13T02:00:07Z] Backing up database...
+[2026-09-13T02:08:17Z] DB backup complete: 5.3G
+[2026-09-13T02:08:17Z] DB backup complete: 5.3G
+[2026-09-13T02:08:17Z] Backing up brain/...
+[2026-09-13T02:08:17Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-12-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-12-pre-res-scan.json
+decisions/
+decisions/2026-09-12-heatmap-pass1-asset-inventory.json
+decisions/2026-09-12-heatmap-pass1-asset-inventory.md
+decisions/2026-09-12-heatmap-pass2-ruled-out-register.json
+decisions/2026-09-12-heatmap-pass2-ruled-out-register.md
+decisions/2026-09-12-heatmap-pass3-external-research.json
+decisions/2026-09-12-heatmap-pass3-external-research.md
+decisions/2026-09-12-heatmap-pass4-combinations.json
+decisions/2026-09-12-heatmap-pass4-combinations.md
+decisions/2026-09-12-heatmap-pass5-shortlist.json
+decisions/2026-09-12-heatmap-pass5-shortlist.md
+decisions/2026-09-12-session-summary.md
+
+sent 843,083 bytes  received 407 bytes  1,686,980.00 bytes/sec
+total size is 13,034,119  speedup is 15.45
+[2026-09-13T02:08:18Z] Brain backup complete
+[2026-09-13T02:08:18Z] Brain backup complete
+[2026-09-13T02:08:18Z] Pruning old backups (keeping 14 days)...
+[2026-09-13T02:08:18Z] Pruning old backups (keeping 14 days)...
+[2026-09-13T02:08:18Z] Backup complete. Drive usage: 70G used
+[2026-09-13T02:08:18Z] Backup complete. Drive usage: 70G used
+[2026-09-14T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-14
+[2026-09-14T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-14
+[2026-09-14T02:00:01Z] Checkpointing WAL...
+[2026-09-14T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-14T02:00:01Z] Backing up database...
+[2026-09-14T02:00:01Z] Backing up database...
+[2026-09-14T02:08:47Z] DB backup complete: 5.5G
+[2026-09-14T02:08:47Z] DB backup complete: 5.5G
+[2026-09-14T02:08:47Z] Backing up brain/...
+[2026-09-14T02:08:47Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-13-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-13-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-13-str002-scoring.json
+decisions/
+decisions/2026-09-13-backfill-market-categories-pagination-fix.md
+decisions/2026-09-13-built-never-connected-sweep.json
+decisions/2026-09-13-built-never-connected-sweep.md
+decisions/2026-09-13-claude-md-correction.md
+decisions/2026-09-13-daily-maintenance-audit.md
+decisions/2026-09-13-observer-burst-loop-and-memory-diagnosis.md
+decisions/2026-09-13-observer-error-parser-pruning-fix.md
+decisions/2026-09-13-session-summary.md
+
+sent 877,528 bytes  received 437 bytes  1,755,930.00 bytes/sec
+total size is 13,287,325  speedup is 15.13
+[2026-09-14T02:08:47Z] Brain backup complete
+[2026-09-14T02:08:47Z] Brain backup complete
+[2026-09-14T02:08:47Z] Pruning old backups (keeping 14 days)...
+[2026-09-14T02:08:47Z] Pruning old backups (keeping 14 days)...
+[2026-09-14T02:08:47Z] Backup complete. Drive usage: 71G used
+[2026-09-14T02:08:47Z] Backup complete. Drive usage: 71G used
+[2026-09-15T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-15
+[2026-09-15T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-15
+[2026-09-15T02:00:04Z] Checkpointing WAL...
+[2026-09-15T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-15T02:00:04Z] Backing up database...
+[2026-09-15T02:00:04Z] Backing up database...
+[2026-09-15T02:11:33Z] DB backup complete: 5.5G
+[2026-09-15T02:11:33Z] DB backup complete: 5.5G
+[2026-09-15T02:11:33Z] Backing up brain/...
+[2026-09-15T02:11:33Z] Backing up brain/...
+sending incremental file list
+./
+feedback_loop_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+polymarket_changelog_state.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-14-audit.json
+agent-outputs/feedback-loop/
+agent-outputs/feedback-loop/2026-09-14-weekly-audit.md
+agent-outputs/positions-scan/
+agent-outputs/positions-scan/2026-09-14-positions-scan.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-14-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-14-str002-scoring.json
+
+sent 725,264 bytes  received 356 bytes  1,451,240.00 bytes/sec
+total size is 13,385,898  speedup is 18.45
+[2026-09-15T02:11:33Z] Brain backup complete
+[2026-09-15T02:11:33Z] Brain backup complete
+[2026-09-15T02:11:33Z] Pruning old backups (keeping 14 days)...
+[2026-09-15T02:11:33Z] Pruning old backups (keeping 14 days)...
+[2026-09-15T02:11:34Z] Backup complete. Drive usage: 72G used
+[2026-09-15T02:11:34Z] Backup complete. Drive usage: 72G used
+[2026-09-16T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-16
+[2026-09-16T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-16
+[2026-09-16T02:00:01Z] Checkpointing WAL...
+[2026-09-16T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-16T02:00:01Z] Backing up database...
+[2026-09-16T02:00:01Z] Backing up database...
+[2026-09-16T02:08:31Z] DB backup complete: 5.5G
+[2026-09-16T02:08:31Z] DB backup complete: 5.5G
+[2026-09-16T02:08:31Z] Backing up brain/...
+[2026-09-16T02:08:31Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-15-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-15-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-15-str002-scoring.json
+
+sent 720,930 bytes  received 274 bytes  480,802.67 bytes/sec
+total size is 13,474,319  speedup is 18.68
+[2026-09-16T02:08:32Z] Brain backup complete
+[2026-09-16T02:08:32Z] Brain backup complete
+[2026-09-16T02:08:32Z] Pruning old backups (keeping 14 days)...
+[2026-09-16T02:08:32Z] Pruning old backups (keeping 14 days)...
+[2026-09-16T02:08:37Z] Backup complete. Drive usage: 73G used
+[2026-09-16T02:08:37Z] Backup complete. Drive usage: 73G used
+[2026-09-17T02:00:05Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-17
+[2026-09-17T02:00:05Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-17
+[2026-09-17T02:00:05Z] Checkpointing WAL...
+[2026-09-17T02:00:05Z] Checkpointing WAL...
+0|0|0
+[2026-09-17T02:00:05Z] Backing up database...
+[2026-09-17T02:00:05Z] Backing up database...
+[2026-09-17T02:08:55Z] DB backup complete: 5.5G
+[2026-09-17T02:08:55Z] DB backup complete: 5.5G
+[2026-09-17T02:08:55Z] Backing up brain/...
+[2026-09-17T02:08:55Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-16-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-16-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-16-str002-scoring.json
+decisions/
+decisions/2026-09-16-monitoring-ingestion-stall-diagnosis.md
+
+sent 736,218 bytes  received 302 bytes  1,473,040.00 bytes/sec
+total size is 13,573,375  speedup is 18.43
+[2026-09-17T02:08:55Z] Brain backup complete
+[2026-09-17T02:08:55Z] Brain backup complete
+[2026-09-17T02:08:55Z] Pruning old backups (keeping 14 days)...
+[2026-09-17T02:08:55Z] Pruning old backups (keeping 14 days)...
+[2026-09-17T02:08:57Z] Backup complete. Drive usage: 73G used
+[2026-09-17T02:08:57Z] Backup complete. Drive usage: 73G used
+[2026-09-18T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-18
+[2026-09-18T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-18
+[2026-09-18T02:00:01Z] Checkpointing WAL...
+[2026-09-18T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-18T02:00:01Z] Backing up database...
+[2026-09-18T02:00:01Z] Backing up database...
+[2026-09-18T02:09:04Z] DB backup complete: 5.6G
+[2026-09-18T02:09:04Z] DB backup complete: 5.6G
+[2026-09-18T02:09:04Z] Backing up brain/...
+[2026-09-18T02:09:04Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-17-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-17-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-17-str002-scoring.json
+decisions/
+decisions/2026-09-16-monitoring-ingestion-stall-diagnosis.md
+decisions/2026-09-17-ingestion-fetch-ceiling-fix.md
+decisions/2026-09-17-notify-queue-and-cycle-wait-fix.md
+decisions/2026-09-17-oos-hash-methodology-and-cycle-compounding.md
+
+sent 810,233 bytes  received 355 bytes  1,621,176.00 bytes/sec
+total size is 13,729,610  speedup is 16.94
+[2026-09-18T02:09:04Z] Brain backup complete
+[2026-09-18T02:09:04Z] Brain backup complete
+[2026-09-18T02:09:04Z] Pruning old backups (keeping 14 days)...
+[2026-09-18T02:09:04Z] Pruning old backups (keeping 14 days)...
+[2026-09-18T02:09:06Z] Backup complete. Drive usage: 74G used
+[2026-09-18T02:09:06Z] Backup complete. Drive usage: 74G used
+[2026-09-19T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-19
+[2026-09-19T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-19
+[2026-09-19T02:00:04Z] Checkpointing WAL...
+[2026-09-19T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-19T02:00:04Z] Backing up database...
+[2026-09-19T02:00:04Z] Backing up database...
+[2026-09-19T02:09:04Z] DB backup complete: 5.6G
+[2026-09-19T02:09:04Z] DB backup complete: 5.6G
+[2026-09-19T02:09:04Z] Backing up brain/...
+[2026-09-19T02:09:04Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-18-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-18-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-18-str002-scoring.json
+decisions/
+decisions/2026-09-17-ingestion-fetch-ceiling-fix.md
+decisions/2026-09-18-component-validation.md
+decisions/2026-09-18-methodology-extraction.json
+decisions/2026-09-18-methodology-extraction.md
+decisions/2026-09-18-session-summary.md
+
+sent 859,835 bytes  received 374 bytes  1,720,418.00 bytes/sec
+total size is 13,926,359  speedup is 16.19
+[2026-09-19T02:09:04Z] Brain backup complete
+[2026-09-19T02:09:04Z] Brain backup complete
+[2026-09-19T02:09:04Z] Pruning old backups (keeping 14 days)...
+[2026-09-19T02:09:04Z] Pruning old backups (keeping 14 days)...
+[2026-09-19T02:09:05Z] Backup complete. Drive usage: 74G used
+[2026-09-19T02:09:05Z] Backup complete. Drive usage: 74G used
+[2026-09-20T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-20
+[2026-09-20T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-20
+[2026-09-20T02:00:01Z] Checkpointing WAL...
+[2026-09-20T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-20T02:00:01Z] Backing up database...
+[2026-09-20T02:00:01Z] Backing up database...
+[2026-09-20T02:09:41Z] DB backup complete: 5.7G
+[2026-09-20T02:09:41Z] DB backup complete: 5.7G
+[2026-09-20T02:09:41Z] Backing up brain/...
+[2026-09-20T02:09:41Z] Backing up brain/...
+sending incremental file list
+./
+corpus_reader_failures.jsonl
+corpus_reader_index.jsonl
+corpus_reader_index_v2.jsonl
+corpus_reader_index_v2_census.json
+corpus_reader_index_v2_query1_detail.json
+corpus_reader_index_v2_query3_detail.json
+corpus_reader_index_v2_query_outputs.json
+corpus_reader_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-19-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-19-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-19-str002-scoring.json
+decisions/
+decisions/2026-09-19-corpus-mining-rq-census-and-contradictions.md
+decisions/2026-09-19-corpus-reader-deterministic-field-fix.md
+decisions/2026-09-19-corpus-reader-schema-and-verification.md
+decisions/2026-09-19-session-summary.md
+decisions/2026-09-19-tier25-supervisory-agent-scoping.md
+
+sent 2,274,680 bytes  received 534 bytes  910,085.60 bytes/sec
+total size is 15,555,932  speedup is 6.84
+[2026-09-20T02:09:43Z] Brain backup complete
+[2026-09-20T02:09:43Z] Brain backup complete
+[2026-09-20T02:09:43Z] Pruning old backups (keeping 14 days)...
+[2026-09-20T02:09:43Z] Pruning old backups (keeping 14 days)...
+[2026-09-20T02:09:43Z] Backup complete. Drive usage: 75G used
+[2026-09-20T02:09:43Z] Backup complete. Drive usage: 75G used
+[2026-09-21T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-21
+[2026-09-21T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-21
+[2026-09-21T02:00:04Z] Checkpointing WAL...
+[2026-09-21T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-21T02:00:04Z] Backing up database...
+[2026-09-21T02:00:04Z] Backing up database...
+[2026-09-21T02:11:30Z] DB backup complete: 5.7G
+[2026-09-21T02:11:30Z] DB backup complete: 5.7G
+[2026-09-21T02:11:30Z] Backing up brain/...
+[2026-09-21T02:11:30Z] Backing up brain/...
+sending incremental file list
+./
+corpus_content_fourth_pilot.jsonl
+corpus_content_fourth_pilot_failures.jsonl
+corpus_content_fourth_pilot_supplementary_2400s.jsonl
+corpus_content_pilot.jsonl
+corpus_content_repilot.jsonl
+corpus_content_repilot_failures.jsonl
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-20-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-20-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-20-str002-scoring.json
+decisions/
+decisions/2026-09-20-corpus-content-extraction-pilot.md
+decisions/2026-09-20-corpus-content-extraction-repilot.md
+decisions/2026-09-20-spawn-agent-silent-failure-fix.md
+
+sent 1,191,944 bytes  received 450 bytes  794,929.33 bytes/sec
+total size is 16,100,731  speedup is 13.50
+[2026-09-21T02:11:31Z] Brain backup complete
+[2026-09-21T02:11:31Z] Brain backup complete
+[2026-09-21T02:11:31Z] Pruning old backups (keeping 14 days)...
+[2026-09-21T02:11:31Z] Pruning old backups (keeping 14 days)...
+[2026-09-21T02:11:31Z] Backup complete. Drive usage: 75G used
+[2026-09-21T02:11:31Z] Backup complete. Drive usage: 75G used
+[2026-09-22T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-22
+[2026-09-22T02:00:04Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-22
+[2026-09-22T02:00:04Z] Checkpointing WAL...
+[2026-09-22T02:00:04Z] Checkpointing WAL...
+0|0|0
+[2026-09-22T02:00:04Z] Backing up database...
+[2026-09-22T02:00:04Z] Backing up database...
+[2026-09-22T02:10:48Z] DB backup complete: 5.7G
+[2026-09-22T02:10:48Z] DB backup complete: 5.7G
+[2026-09-22T02:10:48Z] Backing up brain/...
+[2026-09-22T02:10:48Z] Backing up brain/...
+sending incremental file list
+./
+corpus_content_failures.jsonl
+corpus_content_index.jsonl
+corpus_content_state.json
+feedback_loop_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+polymarket_changelog_state.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-21-audit.json
+agent-outputs/feedback-loop/
+agent-outputs/feedback-loop/2026-09-21-weekly-audit.md
+agent-outputs/positions-scan/
+agent-outputs/positions-scan/2026-09-21-positions-scan.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-21-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-21-str002-scoring.json
+decisions/
+decisions/2026-09-21-corpus-content-extraction-fourth-pilot.md
+decisions/2026-09-21-daily-maintenance-flock-guard.md
+decisions/2026-09-21-dedup-and-length-scaled-timeout.md
+decisions/2026-09-21-disable-sunday-elo-recalc.md
+decisions/2026-09-21-elo-family-inventory.md
+decisions/2026-09-21-session-summary.md
+decisions/2026-09-21-sunday-schedule-design.md
+
+sent 3,543,650 bytes  received 551 bytes  2,362,800.67 bytes/sec
+total size is 18,993,446  speedup is 5.36
+[2026-09-22T02:10:49Z] Brain backup complete
+[2026-09-22T02:10:49Z] Brain backup complete
+[2026-09-22T02:10:49Z] Pruning old backups (keeping 14 days)...
+[2026-09-22T02:10:49Z] Pruning old backups (keeping 14 days)...
+[2026-09-22T02:10:49Z] Backup complete. Drive usage: 76G used
+[2026-09-22T02:10:49Z] Backup complete. Drive usage: 76G used
+[2026-09-23T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-23
+[2026-09-23T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-23
+[2026-09-23T02:00:01Z] Checkpointing WAL...
+[2026-09-23T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-23T02:00:01Z] Backing up database...
+[2026-09-23T02:00:01Z] Backing up database...
+[2026-09-23T02:09:49Z] DB backup complete: 5.7G
+[2026-09-23T02:09:49Z] DB backup complete: 5.7G
+[2026-09-23T02:09:49Z] Backing up brain/...
+[2026-09-23T02:09:49Z] Backing up brain/...
+sending incremental file list
+./
+corpus_content_failures.jsonl
+corpus_content_index.jsonl
+corpus_content_state.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-22-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-22-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-22-str002-scoring.json
+decisions/
+decisions/2026-09-22-corpus-budget-and-flock-probe.md
+
+sent 5,663,580 bytes  received 359 bytes  47,003.64 bytes/sec
+total size is 21,359,673  speedup is 3.77
+[2026-09-23T02:11:49Z] Brain backup complete
+[2026-09-23T02:11:49Z] Brain backup complete
+[2026-09-23T02:11:49Z] Pruning old backups (keeping 14 days)...
+[2026-09-23T02:11:49Z] Pruning old backups (keeping 14 days)...
+[2026-09-23T02:11:49Z] Backup complete. Drive usage: 77G used
+[2026-09-23T02:11:49Z] Backup complete. Drive usage: 77G used
+[2026-09-24T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-24
+[2026-09-24T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-24
+[2026-09-24T02:00:01Z] Checkpointing WAL...
+[2026-09-24T02:00:01Z] Checkpointing WAL...
+1|1964|1964
+[2026-09-24T02:00:01Z] Backing up database...
+[2026-09-24T02:00:01Z] Backing up database...
+[2026-09-24T02:09:48Z] DB backup complete: 5.8G
+[2026-09-24T02:09:48Z] DB backup complete: 5.8G
+[2026-09-24T02:09:48Z] Backing up brain/...
+[2026-09-24T02:09:48Z] Backing up brain/...
+sending incremental file list
+./
+corpus_content_verification_20260923.json
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-23-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-23-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-23-str002-scoring.json
+decisions/
+decisions/2026-09-23-corpus-extraction-verification.md
+
+sent 1,075,448 bytes  received 317 bytes  2,151,530.00 bytes/sec
+total size is 21,774,606  speedup is 20.24
+[2026-09-24T02:09:48Z] Brain backup complete
+[2026-09-24T02:09:48Z] Brain backup complete
+[2026-09-24T02:09:48Z] Pruning old backups (keeping 14 days)...
+[2026-09-24T02:09:48Z] Pruning old backups (keeping 14 days)...
+[2026-09-24T02:09:48Z] Backup complete. Drive usage: 77G used
+[2026-09-24T02:09:48Z] Backup complete. Drive usage: 77G used
+[2026-09-25T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-25
+[2026-09-25T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-25
+[2026-09-25T02:00:01Z] Checkpointing WAL...
+[2026-09-25T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-25T02:00:01Z] Backing up database...
+[2026-09-25T02:00:01Z] Backing up database...
+[2026-09-25T02:13:52Z] DB backup complete: 5.8G
+[2026-09-25T02:13:52Z] DB backup complete: 5.8G
+[2026-09-25T02:13:52Z] Backing up brain/...
+[2026-09-25T02:13:52Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-24-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-24-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-24-str002-scoring.json
+
+sent 774,446 bytes  received 274 bytes  516,480.00 bytes/sec
+total size is 21,886,685  speedup is 28.25
+[2026-09-25T02:13:53Z] Brain backup complete
+[2026-09-25T02:13:53Z] Brain backup complete
+[2026-09-25T02:13:53Z] Pruning old backups (keeping 14 days)...
+[2026-09-25T02:13:53Z] Pruning old backups (keeping 14 days)...
+[2026-09-25T02:13:53Z] Backup complete. Drive usage: 78G used
+[2026-09-25T02:13:53Z] Backup complete. Drive usage: 78G used
+[2026-09-26T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-26
+[2026-09-26T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-26
+[2026-09-26T02:00:01Z] Checkpointing WAL...
+[2026-09-26T02:00:01Z] Checkpointing WAL...
+0|0|0
+[2026-09-26T02:00:01Z] Backing up database...
+[2026-09-26T02:00:01Z] Backing up database...
+[2026-09-26T02:10:11Z] DB backup complete: 5.9G
+[2026-09-26T02:10:11Z] DB backup complete: 5.9G
+[2026-09-26T02:10:11Z] Backing up brain/...
+[2026-09-26T02:10:11Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-25-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-25-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-25-str002-scoring.json
+
+sent 790,136 bytes  received 274 bytes  526,940.00 bytes/sec
+total size is 22,012,435  speedup is 27.85
+[2026-09-26T02:10:12Z] Brain backup complete
+[2026-09-26T02:10:12Z] Brain backup complete
+[2026-09-26T02:10:12Z] Pruning old backups (keeping 14 days)...
+[2026-09-26T02:10:12Z] Pruning old backups (keeping 14 days)...
+[2026-09-26T02:10:13Z] Backup complete. Drive usage: 79G used
+[2026-09-26T02:10:13Z] Backup complete. Drive usage: 79G used
+[2026-09-27T02:00:05Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-27
+[2026-09-27T02:00:05Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-27
+[2026-09-27T02:00:05Z] Checkpointing WAL...
+[2026-09-27T02:00:05Z] Checkpointing WAL...
+0|0|0
+[2026-09-27T02:00:05Z] Backing up database...
+[2026-09-27T02:00:05Z] Backing up database...
+[2026-09-27T02:10:26Z] DB backup complete: 6.0G
+[2026-09-27T02:10:26Z] DB backup complete: 6.0G
+[2026-09-27T02:10:26Z] Backing up brain/...
+[2026-09-27T02:10:26Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-26-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-26-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-26-str002-scoring.json
+
+sent 792,133 bytes  received 274 bytes  528,271.33 bytes/sec
+total size is 22,138,175  speedup is 27.94
+[2026-09-27T02:10:27Z] Brain backup complete
+[2026-09-27T02:10:27Z] Brain backup complete
+[2026-09-27T02:10:27Z] Pruning old backups (keeping 14 days)...
+[2026-09-27T02:10:27Z] Pruning old backups (keeping 14 days)...
+[2026-09-27T02:10:27Z] Backup complete. Drive usage: 79G used
+[2026-09-27T02:10:27Z] Backup complete. Drive usage: 79G used
+[2026-09-28T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-28
+[2026-09-28T02:00:01Z] Starting backup to /mnt/backup/polymarket-backups/2026-09-28
+[2026-09-28T02:00:01Z] Checkpointing WAL...
+[2026-09-28T02:00:01Z] Checkpointing WAL...
+1|3797|0
+[2026-09-28T02:00:01Z] Backing up database...
+[2026-09-28T02:00:01Z] Backing up database...
+[2026-09-28T02:16:20Z] DB backup complete: 6.0G
+[2026-09-28T02:16:20Z] DB backup complete: 6.0G
+[2026-09-28T02:16:20Z] Backing up brain/...
+[2026-09-28T02:16:20Z] Backing up brain/...
+sending incremental file list
+./
+findings.json
+findings.json.bak
+findings.json.lock
+integration-health.json
+signals.json
+signals.json.bak
+signals.json.lock
+agent-outputs/data-audit/
+agent-outputs/data-audit/2026-09-27-audit.json
+agent-outputs/pre-resolution/
+agent-outputs/pre-resolution/2026-09-27-pre-res-scan.json
+agent-outputs/str002-scoring/
+agent-outputs/str002-scoring/2026-09-27-str002-scoring.json
+
+sent 802,366 bytes  received 282 bytes  1,605,296.00 bytes/sec
+total size is 22,272,136  speedup is 27.75
+[2026-09-28T02:16:20Z] Brain backup complete
+[2026-09-28T02:16:20Z] Brain backup complete
+[2026-09-28T02:16:20Z] Pruning old backups (keeping 14 days)...
+[2026-09-28T02:16:20Z] Pruning old backups (keeping 14 days)...
+[2026-09-28T02:16:29Z] Backup complete. Drive usage: 80G used
+[2026-09-28T02:16:29Z] Backup complete. Drive usage: 80G used
+[2026-12-06T19:44:59Z] Starting backup to /mnt/backup/polymarket-backups/2026-12-06
+[2026-12-06T19:44:59Z] Checkpointing WAL...
+[2026-12-06T19:44:59Z] Backing up database...
+[2026-12-06T19:55:31Z] DB backup complete: 6.1G
+[2026-12-06T19:55:31Z] Backing up brain/...
+[2026-12-06T19:55:31Z] Brain backup complete
+[2026-12-06T19:55:31Z] Pruning old backups (keeping 14 days)...
+[2026-12-06T19:55:31Z] Backup complete. Drive usage: 81G used

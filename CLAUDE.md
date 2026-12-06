@@ -19,7 +19,7 @@ Owner: Oscar (ozziejparris@gmail.com). Server: UM890 Pro running Ubuntu, accessi
 | Phase 7 — Live Pilot | ⏳ Pending | Phase 6 exit criteria met; V2 CLOB execution layer built; kill switch tested |
 | Phase 8 — Scaled Operation | ⏳ Pending | Multi-book, RL sizing, full self-improving loop governing real capital |
 
-> **WARNING: The `trading-swarm` systemd service has NOT been started yet.** The system is waiting for a 48-hour parallel run of the polymarket observer/monitoring services before the orchestrator goes live. Do not `systemctl start trading-swarm` without Oscar's explicit instruction.
+> **UPDATE (2026-12-06): this note was out of date.** `trading-swarm.service` had in fact been running — it was one of the three core services covered by daily checks in Aug–Sep 2026, alongside `polymarket-monitoring` and `polymarket-observer`. As of 2026-12-06 all three are **stopped and disabled** per Oscar's decision (made late Sep 2026) to pause geopolitics monitoring and free the box for the water-prediction project. See `brain/decisions/2026-12-06-geopolitics-monitoring-pause.md` for what was paused and the exact re-enable commands. Do not re-enable without Oscar's explicit instruction.
 
 ---
 
